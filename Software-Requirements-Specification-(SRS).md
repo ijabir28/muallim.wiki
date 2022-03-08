@@ -27,16 +27,22 @@ also it will help with notice and package information about the Hajj.
 ## Requirements
 ### 3.1 Functional Requirements
 1. **As a user,**<br/>
-**I want to**<br/>
-**so that,**<br/>
+**I want to** purchase packages online.<br/>
+**so that,** I can browse and purchase packages from anywhere<br/>
 
 **Confirmation**<br/>
+* Users will be able to browse and choose packages online
+* Users can choose between packages
+* Users can buy packages online
 
 2. **As a user,**<br/>
-**I want to**<br/>
-**so that,**<br/>
+**I want to** get important notices through text messeges<br/>
+**so that,** I don't miss any important notices<br/>
 
 **Confirmation**<br/>
+* Users will be notified of any important notices.
+* Users will get through text message
+* Users can be notified through email also
 
 3. **As a user,** <br/>
 **I want** a valid license agency that is approved by the government <br/>
