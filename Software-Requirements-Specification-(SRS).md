@@ -89,8 +89,8 @@ also it will help with notice and package information about the Hajj.
 **so that,** I can be able to know about the experience of other people <br/>
 
 **Confirmation**<br/>
-*User will be able to go to vlog section from the navigation menu 
-*User will be able to other people vlogs about participating Holy Hajj and Umrah from the vlog option.
+* User will be able to go to vlog section from the navigation menu 
+* User will be able to other people vlogs about participating Holy Hajj and Umrah from the vlog option.
 
 
 ### 3.2 Non Functional Requirements
