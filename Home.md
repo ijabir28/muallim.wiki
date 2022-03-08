@@ -1,4 +1,5 @@
-Welcome to the muallim wiki!
+Welcome to the muallim wiki!<br>
+Muallim (معلم): One-stop service for Hajj & Umrah
 
 ## Prepared By
 
