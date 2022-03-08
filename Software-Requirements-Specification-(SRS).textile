@@ -1,0 +1,123 @@
+\chapter{Introduction}
+\label{ch:intro}
+
+\section{Purpose }
+Every year, millions of Muslims go to Mecca, Saudi Arabia, on a religious pilgrimage known as the "Hajj." Due to the enormous number of pilgrims, limited Hajj season, and particular geographical region for pilgrim mobility, Bangladeshi authorities and Hajj organizers face a difficult challenge in managing Hajj operations. The enormity of the Hajj pilgrimage is unrivaled, and travelers encounter a slew of issues.Many agencies have failed to deliver on their pledges to provide pilgrims with different amenities after they arrive in Mecca-Medina in the past. Our goal is to design a project management system that will give better services and clear rules to users so that they may make the best decision possible. The website gives a list of recognized agencies as well as instructions with contact information to help consumers distinguish between false and genuine documents also it will help with notice and package information about the Hajj.
+
+\section{Intended Audience}
+\section{Intended Use}
+\section{Product Scope}
+\section{Risk Definition}
+
+
+\chapter{Overall Description}
+\label{Overall Description}
+
+\section{User Classes and Characteristics}
+
+\section{User Needs}
+
+\section{Operating Environment}
+
+\section{Constraints}
+
+\section{Assumptions}
+
+\newpage
+
+
+
+
+\chapter{Requirements}
+\label{Requirements}
+
+\section{Functional Requirements}
+
+\begin{enumerate}
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} 
+        \\\textbf{so that,} 
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item P
+        \end{itemize}
+    
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} 
+        \\\textbf{so that,} 
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item P
+        \end{itemize}
+    
+    
+    \item \textbf{As a} user,
+        \\\textbf{I want} a valid license agency that is approved by the government 
+        \\\textbf{so that,} I can decide which agency I will choices for my  hajj
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item User can see which agencies are approved by the government which one is not
+            \item Users can choices for different agencies for the list
+            \item Users can see some past history of the agencies
+            \item Users can see if they fall into a fake agency
+            \item Users can communicate with agencies
+        \end{itemize}
+    
+    
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} know all the packages and what it delivers
+        \\\textbf{so that,} I can decide which packages is best for me in my budget 
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item Users can see which agencies offer which packages
+            \item Users can compare packages
+            \item Users can get packages details
+            \item Users can custom their packages
+        \end{itemize}
+        
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} be able to pay online and offline both
+        \\\textbf{so that,} I have flexibility to choose between options.
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item User will be able to pay through VISA/MasterCard or any other bank cards.
+            \item User will be able to pay through mobile banking system like bKash, Nagad, Rocket etc.
+            \item User will be able to pay through bank check/cash directly to our office.
+        \end{itemize}
+    
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} be able to be able to take virtual tour.
+        \\\textbf{so that,} I can visit all the places and events of Holy Hajj and Umrah virtually.
+
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item User will be able to travel the places of Makkah and Madinah virtually.
+            \item User will be able to see the events during Holy Hajj and Umrah virtually.
+        \end{itemize}
+        
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} 
+        \\\textbf{so that,} 
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item P
+        \end{itemize}
+    
+    \item \textbf{As a} user, 
+        \\\textbf{I want to} 
+        \\\textbf{so that,} 
+        \\\textbf{Confirmation}
+        \begin{itemize}
+            \item P
+        \end{itemize}
+\end{enumerate}
+
+\section{Non Functional Requirements}
+
+\begin{appendices}
+\chapter{Glossary}
+
+
+\end{appendices}
+
+
