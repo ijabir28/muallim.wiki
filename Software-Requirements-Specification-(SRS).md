@@ -77,7 +77,7 @@ also it will help with notice and package information about the Hajj.
 * User will be able to see the events during Holy Hajj and Umrah virtually.
 
 7. **As a user,**<br/>
-**I want to**be able to message the support team directly<br/>
+**I want to** be able to message the support team directly<br/>
 **so that,** I can get my queries and get my questions answered directly <br/>
 
 **Confirmation**<br/>
@@ -85,10 +85,13 @@ also it will help with notice and package information about the Hajj.
 * User will be able to talk via chat message with support team to clarify their queries. 
 
 8. **As a user,**<br/>
-**I want to**<br/>
-**so that,**<br/>
+**I want to** be able to see vlogs of people participating in holy Hajj and Umrah <br/>
+**so that,** I can be able to know about the experience of other people <br/>
 
 **Confirmation**<br/>
+*User will be able to go to vlog section from the navigation menu 
+*User will be able to other people vlogs about participating Holy Hajj and Umrah from the vlog option.
+
 
 ### 3.2 Non Functional Requirements
 
