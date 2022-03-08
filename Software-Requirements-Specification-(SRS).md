@@ -78,11 +78,11 @@ also it will help with notice and package information about the Hajj.
 
 7. **As a user,**<br/>
 **I want to**be able to message the support team directly<br/>
-**so that,**I can get my queries and get my questions answered directly <br/>
+**so that,** I can get my queries and get my questions answered directly <br/>
 
 **Confirmation**<br/>
-*User will be able to send direct massage though message box. 
-*User will be able to talk via chat message with support team to clarify their queries. 
+* User will be able to send direct massage though message box. 
+* User will be able to talk via chat message with support team to clarify their queries. 
 
 8. **As a user,**<br/>
 **I want to**<br/>
