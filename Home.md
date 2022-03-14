@@ -1,16 +1,17 @@
 Welcome to the muallim wiki!<br>
-Muallim (معلم): One-stop service for Hajj & Umrah
+## Muallim (معلم)<br>
+One-stop service for Hajj & Umrah
 
 
 
-## Project Associates:
+### Project Associates
 
 **Jabir Ibne Kamal** (1320177042)<br>
 **S. M. NIAZ MAHMUD** (1713079042)<br>
 **Muhammad Syed** (1713084642)<br>
 **Sifat Ibna Montha** (1520450042)<br><br>
 
-## Project Supervisor:
+### Project Supervisor
 
 **Md. Mushfiq Anwar**<br><br>
 
