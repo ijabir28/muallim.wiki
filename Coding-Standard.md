@@ -3,13 +3,13 @@ Node.js Documention-> https://nodejs.org/en/docs/
 
 ***
 
-## Naming Conventions:  
+## Naming Conventions  
 * Constants: **camelCase**  
 * Functions: **camelCase**  
 * Class: **PascalCase**  
 * Files and Folder: **snake_case**  
 
-## Folder Structure: 
+## Folder Structure 
 UI and Business logic must be kept in separate files at all times.  
 **Demo Structure:**
 
@@ -44,21 +44,21 @@ index.js <br>
 ***
 
 
-## Formatting and Indentation: 
+## Formatting and Indentation 
 Tabs are to be used for indentation.
 
-## If Statement:  
+## If Statement  
 `if(condition){  `  
     `statement;  `  
 `}`
 
-## Function:  
+## Function  
 `<returnType> functionName (<type> param){  `  
     `statement;  `  
     `return _item;  `  
 `}`    
 
-## Test:  
+## Test  
 `void main(){`  
    `test('description', () {`  
       `var _result = _callFunction();`  
@@ -67,7 +67,7 @@ Tabs are to be used for indentation.
    `}`  
 
 
-## Test (Asynchronous Fucntions):  
+## Test (Asynchronous Fucntions)  
 `void main(){`  
 
     `await _callFunction().then((value) => {`  
