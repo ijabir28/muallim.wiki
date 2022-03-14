@@ -10,8 +10,24 @@ in the past. Our goal is to design a project management system that will give be
 users so that they may make the best decision possible. The website gives a list of recognized agencies as well
 as instructions with contact information to help consumers distinguish between false and genuine documents
 also it will help with notice and package information about the Hajj.
+
 ### 1.2 Intended Audience
+This document is intended for:
+
+* Project Manager
+* Developers
+* QA
+
 ### 1.3 Intended Use
+* **Project Manager**: This document will help the project managers to structure and
+organize his/her team. So that the project can be completed on time and also meets
+all the requirements.
+* **Developer**s: This document will help the developers to focus on the portion of the
+work according to priority. Developers can use the document as a reference to do the
+work perfectly. This enhances the productivity of the developers.
+* **QA**: This document will help the testing team to test the product efficiently and
+perfectly. Finding bugs will be much easier using this document as a reference.
+
 ### 1.4 Product Scope
 ### 1.5 Risk Definition
 
@@ -20,7 +36,29 @@ also it will help with notice and package information about the Hajj.
 ### 2.1 User Classes and Characteristics
 ### 2.2 User Needs
 ### 2.3 Operating Environment
+
 ### 2.4 Constraints
+This product is based on serverless architecture. Therefore, some of the constraints are:  
+**From a business perspective**  
+* Reduced overall control.
+* Vendor lock-in requires more trust for a third-party provider.
+* Additional exposure to risk requires more trust for a third-party provider.
+* Security risk.
+* Disaster recovery risk
+* Cost is unpredictable because the number of executions is not predefined
+ 
+**From a developer perspective**
+* Immature technology results in component fragmentation, unclear best practices.
+* Architectural complexity.
+* The discipline required against function sprawl.
+* Testing locally becomes tricky.
+* Significant restrictions on the local state.
+* Execution duration is capped.
+* Lack of operational tools 
+
+**From a user perspective**
+* Unless architected correctly, an app could provide a poor user experience as a result of increased request latency.
+
 ### 2.5 Assumptions
 
 # Chapter 3
