@@ -156,3 +156,7 @@ This product is based on serverless architecture. Therefore, some of the constra
 # Appendix A
 ## Glossary
 **SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
+**Muallim:** The word muallim (معلم) is an Arabic word. It means teacher. Often the guide of a kafila (group) of hajj/umrah doing people is called muallim.
+
+**Kafila:** The group of people who are doing hajj/umrah is called kafila.
