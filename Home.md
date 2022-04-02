@@ -13,7 +13,7 @@ One-stop service for Hajj & Umrah
 
 ### Project Supervisor
 
-**Md. Mushfiq Anwar**<br><br>
+**Dr. Md Musfique Anwar **<br><br>
 
 
 **North South University**<br>
