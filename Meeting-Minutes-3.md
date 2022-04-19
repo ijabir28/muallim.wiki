@@ -5,7 +5,7 @@ Attendees: Jabir Ibne Kamal(JI), S. M. NIAZ MAHMUD(NM), Muhammad Syed (MS), Sifa
 
 **Decisions**
 =============================
-* Unit testing tool “jestjs” is selected for the project.
+* Unit testing tool “jest” is selected for the project.
 
 **Actions**
 =============================
