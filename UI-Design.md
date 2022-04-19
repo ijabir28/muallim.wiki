@@ -12,3 +12,9 @@
 
 ![](https://github.com/ijabir28/muallim/blob/main/UI%20Rough/ui_rough_5.jpg)
 ***
+
+![](https://github.com/ijabir28/muallim/blob/main/UI%20Rough/home_page.png)
+***
+
+![](https://github.com/ijabir28/muallim/blob/main/UI%20Rough/packages_page.png)
+***
