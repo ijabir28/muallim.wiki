@@ -1,6 +1,6 @@
-**jest — Jest testing tool**
+**jest — testing tool for Javascript**
 =============================
-<a href="https://jestjs.io/docs/getting-started">JestTesting</span></a>
+<a href="https://jestjs.io/docs/getting-started">Jest Testing Tool</span></a>
 
 **Overview**
 =============================
