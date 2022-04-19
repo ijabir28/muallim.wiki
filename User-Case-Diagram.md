@@ -1,1 +1,1 @@
-![use_case](https://user-images.githubusercontent.com/47942049/93936565-2c3eb080-fd48-11ea-8050-bc3e474de5e1.png)
+![use_case](https://github.com/ijabir28/muallim/blob/main/UI%20Rough/use_case_diagram.png)
