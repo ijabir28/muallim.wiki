@@ -1,4 +1,4 @@
-**jestjs — Jest testing framework**
+**jest — Jest testing tool**
 =============================
 <a href="https://jestjs.io/docs/getting-started">JestTesting</span></a>
 
