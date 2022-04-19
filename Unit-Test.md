@@ -7,6 +7,9 @@
 Jest is a JavaScript test runner that lets you access the DOM via jsdom. While jsdom is only an approximation of how the browser works, it is often good enough for testing React components. Jest provides a great iteration speed combined with powerful features like mocking modules and timers so you can have more control over how the code executes.
 
 
+![](https://github.com/ijabir28/muallim/blob/main/UI%20Rough/jest_install.png)
+
+
 **Example**
 =============================
 In this example, we will write a test case for the following module saved as `sum.js`:
