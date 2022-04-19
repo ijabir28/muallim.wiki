@@ -29,13 +29,40 @@ work perfectly. This enhances the productivity of the developers.
 perfectly. Finding bugs will be much easier using this document as a reference.
 
 ### 1.4 Product Scope
+  This Hajj Management System will provide better services and proper guidelines to the user. 
+* The Database contains every information about a hajji, authorized hajj agencies, monazzems and guides. 
+* Details of any registered hajji could be inserted through the website to the database by admin members.
+* The website provides a list of authorized agencies and the guides with their contacts for people to differentiate between fake and original ones. 
+
+
 ### 1.5 Risk Definition
+* Too many server requests is not controllable for the server.
+* Too much user at a same time can cause server traffic.
 
 # Chapter 2
+
 ## Overall Description
+Our team wants to create a project management system "muallim" and that will provide better services and proper guidelines to the user. 
+We develop this based on some important notes.
+* Lack of proper information about the Hajj & umrah Agencies.
+* Lack of information about the Hajj & umrah  Packages.
+* It will provide proper information.
+* Economically friendly.
+* It will be helpful for mass people to find information easily.
 ### 2.1 User Classes and Characteristics
+This web based application helps Haji who want to go for Hajj or umrah. Those who want to go for Hajj & umrah can take proper guidelines from this application. This application is user friendly so anyone can use this application to get the proper information.
+* user can be an haji.
+* user can be any people.
+* user can be a Hajj & umrah Agencies.
+
 ### 2.2 User Needs
+Haji will be using this application to get Hajj & umrah proper guidelines. if they want they can buy Hajj & umrah  Packages for agencies who are approved by the government.
+
 ### 2.3 Operating Environment
+* Operating environment for the haji help service is as listed below:
+    * Operating system: Any kind of OS which supports browsing.
+    * Database: SQLite.
+    * Platform: JavaScript, ReactJs Framework.
 
 ### 2.4 Constraints
 This product is based on serverless architecture. Therefore, some of the constraints are:  
@@ -60,6 +87,10 @@ This product is based on serverless architecture. Therefore, some of the constra
 * Unless architected correctly, an app could provide a poor user experience as a result of increased request latency.
 
 ### 2.5 Assumptions
+* Users can read and write English.
+* Users have devices that support internet service.
+* Users have internet connection .
+* Users are familiar with web browsing and can interact with website
 
 # Chapter 3
 ## Requirements
